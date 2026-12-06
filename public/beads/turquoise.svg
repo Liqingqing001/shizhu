@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="gturquoise" cx="35%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#dcfff6"/>
+      <stop offset="46%" stop-color="#3cbfa6"/>
+      <stop offset="100%" stop-color="#176860"/>
+    </radialGradient>
+    <radialGradient id="vturquoise" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="cturquoise"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="104" r="96" fill="#1a120c" opacity="0.16"/>
+  <g clip-path="url(#cturquoise)">
+    <circle cx="100" cy="100" r="94" fill="url(#gturquoise)"/>
+    <circle cx="118.7" cy="112.3" r="3.2" fill="#243833" opacity="0.52"/><circle cx="85.8" cy="128.3" r="2.8" fill="#243833" opacity="0.87"/><circle cx="108.5" cy="83.5" r="3.5" fill="#243833" opacity="0.46"/><circle cx="169.5" cy="141.8" r="4.0" fill="#243833" opacity="0.61"/><circle cx="98.8" cy="78.5" r="2.6" fill="#243833" opacity="0.71"/><circle cx="131.5" cy="97.1" r="4.0" fill="#243833" opacity="0.48"/><circle cx="124.8" cy="163.5" r="1.6" fill="#243833" opacity="0.74"/><circle cx="65.1" cy="136.6" r="4.3" fill="#243833" opacity="0.77"/><circle cx="160.4" cy="53.1" r="3.3" fill="#243833" opacity="0.80"/><circle cx="91.8" cy="69.2" r="2.2" fill="#243833" opacity="0.63"/><circle cx="162.5" cy="51.9" r="3.9" fill="#243833" opacity="0.70"/><circle cx="68.4" cy="169.2" r="1.8" fill="#243833" opacity="0.57"/><circle cx="109.1" cy="73.2" r="3.4" fill="#243833" opacity="0.84"/><circle cx="102.9" cy="81.9" r="3.1" fill="#243833" opacity="0.64"/><circle cx="100.3" cy="58.8" r="2.1" fill="#243833" opacity="0.38"/><circle cx="130.9" cy="102.1" r="3.3" fill="#243833" opacity="0.40"/><circle cx="30.5" cy="64.5" r="3.5" fill="#243833" opacity="0.45"/><circle cx="130.2" cy="157.4" r="3.0" fill="#243833" opacity="0.52"/><circle cx="164.4" cy="130.2" r="3.6" fill="#243833" opacity="0.81"/><circle cx="94.8" cy="81.2" r="1.7" fill="#243833" opacity="0.71"/><circle cx="78.2" cy="76.6" r="2.5" fill="#243833" opacity="0.48"/><circle cx="104.6" cy="153.4" r="4.5" fill="#243833" opacity="0.36"/>
+    <circle cx="100" cy="100" r="94" fill="url(#vturquoise)"/>
+    <ellipse cx="74" cy="60" rx="32" ry="16" fill="#fff" opacity="0.4" transform="rotate(-28 74 60)"/>
+    <ellipse cx="88" cy="68" rx="10" ry="5.5" fill="#fff" opacity="0.7" transform="rotate(-28 88 68)"/>
+  </g>
+</svg>

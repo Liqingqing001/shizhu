@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="gamethyst" cx="35%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#f6edff"/>
+      <stop offset="46%" stop-color="#9b6bbf"/>
+      <stop offset="100%" stop-color="#4e2678"/>
+    </radialGradient>
+    <radialGradient id="vamethyst" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="camethyst"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="104" r="96" fill="#1a120c" opacity="0.16"/>
+  <g clip-path="url(#camethyst)">
+    <circle cx="100" cy="100" r="94" fill="url(#gamethyst)"/>
+    <path d="M100 26 L154 68 L136 146 L64 146 L46 68 Z" fill="white" opacity="0.08"/><path d="M100 26 L154 68 L136 146 L64 146 L46 68 Z" fill="none" stroke="#f8f2ff" stroke-width="1.5" opacity="0.7"/><path d="M100 26 L100 98 L154 68 M100 98 L136 146 M100 98 L64 146 M100 98 L46 68" stroke="#f8f2ff" stroke-width="1.1" opacity="0.45"/>
+    <circle cx="100" cy="100" r="94" fill="url(#vamethyst)"/>
+    <ellipse cx="74" cy="60" rx="32" ry="16" fill="#fff" opacity="0.4" transform="rotate(-28 74 60)"/>
+    <ellipse cx="88" cy="68" rx="10" ry="5.5" fill="#fff" opacity="0.7" transform="rotate(-28 88 68)"/>
+  </g>
+</svg>

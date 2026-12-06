@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="gobsidian" cx="35%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#8a8a8a"/>
+      <stop offset="46%" stop-color="#1c1c1c"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <radialGradient id="vobsidian" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="cobsidian"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="104" r="96" fill="#1a120c" opacity="0.16"/>
+  <g clip-path="url(#cobsidian)">
+    <circle cx="100" cy="100" r="94" fill="url(#gobsidian)"/>
+    <circle cx="43.1" cy="127.5" r="3.6" fill="#e8c86a" opacity="0.76"/><circle cx="94.3" cy="135.7" r="2.6" fill="#e8c86a" opacity="0.40"/><circle cx="144.7" cy="89.9" r="4.2" fill="#e8c86a" opacity="0.81"/><circle cx="116.8" cy="85.8" r="2.2" fill="#e8c86a" opacity="0.85"/><circle cx="114.9" cy="85.4" r="1.8" fill="#e8c86a" opacity="0.88"/><circle cx="117.8" cy="135.1" r="2.0" fill="#e8c86a" opacity="0.58"/><circle cx="115.6" cy="69.9" r="4.0" fill="#e8c86a" opacity="0.50"/><circle cx="103.1" cy="43.2" r="1.6" fill="#e8c86a" opacity="0.58"/><circle cx="75.8" cy="41.7" r="1.3" fill="#e8c86a" opacity="0.85"/><circle cx="125.3" cy="28.9" r="3.5" fill="#e8c86a" opacity="0.44"/><circle cx="53.9" cy="152.0" r="3.4" fill="#e8c86a" opacity="0.71"/><circle cx="84.4" cy="50.5" r="2.0" fill="#e8c86a" opacity="0.59"/><circle cx="123.1" cy="126.8" r="3.6" fill="#e8c86a" opacity="0.51"/><circle cx="56.6" cy="91.1" r="3.6" fill="#e8c86a" opacity="0.86"/><circle cx="75.5" cy="146.2" r="3.9" fill="#e8c86a" opacity="0.62"/><circle cx="123.5" cy="93.4" r="3.3" fill="#e8c86a" opacity="0.44"/><circle cx="143.3" cy="89.1" r="1.3" fill="#e8c86a" opacity="0.65"/><circle cx="101.8" cy="61.8" r="2.7" fill="#e8c86a" opacity="0.86"/><circle cx="43.8" cy="150.2" r="4.3" fill="#e8c86a" opacity="0.40"/><circle cx="47.8" cy="71.0" r="1.6" fill="#e8c86a" opacity="0.64"/><circle cx="121.1" cy="96.5" r="1.9" fill="#e8c86a" opacity="0.83"/><circle cx="133.5" cy="100.2" r="3.7" fill="#e8c86a" opacity="0.67"/>
+    <circle cx="100" cy="100" r="94" fill="url(#vobsidian)"/>
+    <ellipse cx="74" cy="60" rx="32" ry="16" fill="#fff" opacity="0.4" transform="rotate(-28 74 60)"/>
+    <ellipse cx="88" cy="68" rx="10" ry="5.5" fill="#fff" opacity="0.7" transform="rotate(-28 88 68)"/>
+  </g>
+</svg>

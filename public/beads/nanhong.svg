@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="gnanhong" cx="35%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#ffc2b5"/>
+      <stop offset="46%" stop-color="#d64545"/>
+      <stop offset="100%" stop-color="#7a1d24"/>
+    </radialGradient>
+    <radialGradient id="vnanhong" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="cnanhong"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="104" r="96" fill="#1a120c" opacity="0.16"/>
+  <g clip-path="url(#cnanhong)">
+    <circle cx="100" cy="100" r="94" fill="url(#gnanhong)"/>
+    <path d="M16 84 C58 58, 96 118, 150 86 S196 64, 208 96" stroke="#ffd4cc" stroke-width="12" fill="none" opacity="0.5" stroke-linecap="round"/><path d="M8 124 C64 104, 118 156, 196 128" stroke="#ffc2b5" stroke-width="8" fill="none" opacity="0.38" stroke-linecap="round"/>
+    <circle cx="100" cy="100" r="94" fill="url(#vnanhong)"/>
+    <ellipse cx="74" cy="60" rx="32" ry="16" fill="#fff" opacity="0.4" transform="rotate(-28 74 60)"/>
+    <ellipse cx="88" cy="68" rx="10" ry="5.5" fill="#fff" opacity="0.7" transform="rotate(-28 88 68)"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="gpearl" cx="35%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="46%" stop-color="#f3eee4"/>
+      <stop offset="100%" stop-color="#d4cbbd"/>
+    </radialGradient>
+    <radialGradient id="vpearl" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="cpearl"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="104" r="96" fill="#1a120c" opacity="0.16"/>
+  <g clip-path="url(#cpearl)">
+    <circle cx="100" cy="100" r="94" fill="url(#gpearl)"/>
+    
+    <circle cx="100" cy="100" r="94" fill="url(#vpearl)"/>
+    <ellipse cx="74" cy="60" rx="32" ry="16" fill="#fff" opacity="0.4" transform="rotate(-28 74 60)"/>
+    <ellipse cx="88" cy="68" rx="10" ry="5.5" fill="#fff" opacity="0.7" transform="rotate(-28 88 68)"/>
+  </g>
+</svg>

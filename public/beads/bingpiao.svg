@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="gbingpiao" cx="35%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#ffe8e2"/>
+      <stop offset="46%" stop-color="#e07a72"/>
+      <stop offset="100%" stop-color="#8f3036"/>
+    </radialGradient>
+    <radialGradient id="vbingpiao" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.32"/>
+    </radialGradient>
+    <clipPath id="cbingpiao"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="104" r="96" fill="#1a120c" opacity="0.16"/>
+  <g clip-path="url(#cbingpiao)">
+    <circle cx="100" cy="100" r="94" fill="url(#gbingpiao)"/>
+    <path d="M38 112 C70 42, 154 48, 164 112 C156 168, 58 172, 48 120" stroke="#fff7f4" stroke-width="16" fill="none" opacity="0.38" stroke-linecap="round"/><path d="M72 92 C104 68, 136 104, 122 136" stroke="#ffe8e2" stroke-width="9" fill="none" opacity="0.45" stroke-linecap="round"/>
+    <circle cx="100" cy="100" r="94" fill="url(#vbingpiao)"/>
+    <ellipse cx="74" cy="60" rx="32" ry="16" fill="#fff" opacity="0.4" transform="rotate(-28 74 60)"/>
+    <ellipse cx="88" cy="68" rx="10" ry="5.5" fill="#fff" opacity="0.7" transform="rotate(-28 88 68)"/>
+  </g>
+</svg>
